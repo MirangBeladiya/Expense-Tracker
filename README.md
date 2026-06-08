@@ -136,18 +136,6 @@ This project is licensed under the MIT License © 2025
 
 --
 
-### 👤 Author
-
-Kapupara Krushil
-
-📧 Email: krusilkapupara456@gmail.com
-
-🔗 GitHub: @Krushil45
-
-🔗 LinkedIn: krushil-kapupara
-
---
-
 ### 🤝 Contributions
 
 We welcome all contributions — ideas, documentation, or code improvements.
